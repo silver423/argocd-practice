@@ -5,7 +5,7 @@ metadata:
 spec:
   selector:
     app.kubernetes.io/name: web-deploy
-  type: ClutserIP
+  type: ClusterIP
   ports:
   - protocol: TCP
     port: 80
